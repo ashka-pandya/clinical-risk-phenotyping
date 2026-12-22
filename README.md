@@ -146,6 +146,39 @@ Raw clinical records, patient-level derived datasets, and trained models are not
 MIMIC-IV:
 https://physionet.org/content/mimiciv/3.1/
 
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ashka-pandya/clinical-risk-phenotyping.git
+cd clinical-risk-phenotyping
+pip install -r requirements.txt
+```
+
+Open `clinical_risk_phenotyping.ipynb` in Google Colab.
+
+### Prerequisites
+
+- Credentialed PhysioNet account
+- Approved access to MIMIC-IV v3.1
+- Authorized Google Cloud project
+- BigQuery access to the MIMIC-IV datasets
+
+### Execution Workflow
+
+1. Authenticate with Google Cloud.
+2. Configure your authorized Google Cloud project.
+3. Execute the cohort construction and feature engineering queries.
+4. Run patient-grouped model development and evaluation.
+5. Perform calibration, sensitivity analysis, and phenotype discovery.
+
+Notebook outputs have been cleared for public distribution.
+Reported results reflect the original academic experiment.
+BigQuery execution may incur Google Cloud charges.
+
+
 ## Disclaimer
 
 This project is intended for academic and research purposes. It is not a clinically validated prediction or decision-support system.
