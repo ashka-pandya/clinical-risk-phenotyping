@@ -1,0 +1,10 @@
+google-cloud-bigquery
+db-dtypes
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+scipy
+statsmodels
+jupyter
